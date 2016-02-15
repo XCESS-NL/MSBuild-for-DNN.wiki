@@ -41,9 +41,12 @@ It is important that the project location is your **DesktopModules** folder, as 
 
 The created project will look like this:
 
-| **CleanUp** | This folder contains the files to be cleaned up during installation. On each line in the file there is an instruction for a clean action for that file. It contains the path and the filename. For example:Install\Module\YourModule01.00.00Install.resourcesInstall\Module\YourModule01.00.01Install.resourcesDesktopModules\YourModule\bgcolor.gif |
+| **CleanUp** | This folder contains the files to be cleaned up during installation. On each line in the file there is an instruction for a clean action for that file. It contains the path and the filename. For example: Install\Module\YourModule01.00.00Install.resources
+Install\Module\YourModule01.00.01
+Install.resourcesDesktopModules\YourModule\bgcolor.gif |
 | --- | --- |
-| **Config** | This folder contains a file that helps you manipulate the web.config file in your installation. By adding a line of commands the dnn file will be merged with a section for web.config changes. The usage of this file is described inside the file itself. An example of the command could be:/configuration/appSettings:add:key="newConfigItem":value="newConfigValue":collision=overwrite |
+| **Config** | This folder contains a file that helps you manipulate the web.config file in your installation. By adding a line of commands the dnn file will be merged with a section for web.config changes. The usage of this file is described inside the file itself. An example of the command could be:
+/configuration/appSettings:add:key="newConfigItem":value="newConfigValue":collision=overwrite |
 | **ReleaseNotes** | This folder contains the ReleaseNotes. Depending on the version you are building, the MSBuild extension includes the file that is corresponding to the Module version. This can contain either html or plain text |
 | **SqlDataProvider files** | Since they are part of the installation process, they are included in this folder. |
 | **Attributes** | This file is used to add the attributes to the components. |
