@@ -1,5 +1,3 @@
-# Attributes
-
 ## Overview of all attributes
 * DnnAuthenticationControlAttribute
 * DnnAuthenticationTypeAttribute
