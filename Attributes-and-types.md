@@ -1,21 +1,1 @@
-## Overview of all attributes
-* DnnAuthenticationControlAttribute
-* DnnAuthenticationTypeAttribute
-* DnnAzureCompliantAttribute
-* DnnBaseModuleControlAttribute
-* DnnBusinessControllerAttribute
-* DnnDesktopModuleAttribute
-* DnnManifestAttribute
-* DnnModuleControlAttribute
-* DnnModulePermissionAttribute
-* DnnMvcModuleControlAttribute
-* DnnPackageAttribute
-* DnnPackageDependencyAttribute
-
-## Overview of all types
-* DnnAuthenticationControlType
-* DnnComponentType
-* DnnControlType
-* DnnModuleControlKeys
-* DnnPackageDependencyType
-* DnnPackageType
+## Overview of all attributes**DnnAuthenticationControl**:**DnnAuthenticationType**:**DnnAzureCompliant**:**DnnBaseModuleControl**:**DnnBusinessController**:**DnnDesktopModule**:**DnnManifest**:**DnnModuleControl**:**DnnModulePermission**:**DnnMvcModuleControl**:**DnnPackage**:**DnnPackageDependency**: defines the dependancy of the extension on the existance of other components, e.g. the version of DNN## Overview of all typesThese types are related to the corresponding attributes**DnnAuthenticationControlType**:**DnnComponentType**:**DnnControlType**:**DnnModuleControlKeys**:**DnnPackageDependencyType**:**DnnPackageType**:
