@@ -1,6 +1,4 @@
-﻿## DnnPackageDependencyType
-
-Specifies a dependency on installed version or extension
+﻿Specifies the dependency types available
 
     public enum DnnPackageDependencyType
     {
