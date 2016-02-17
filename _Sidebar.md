@@ -1,5 +1,5 @@
 Introduction
 
-[Attributes](Attributes-and-types)
+[Attributes](Attributes)
 
-[Types]
+[Types](Types)
