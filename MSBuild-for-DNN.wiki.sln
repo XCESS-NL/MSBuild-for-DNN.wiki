@@ -15,11 +15,17 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Attributes", "Attributes", 
 		DnnPackageDependency.md = DnnPackageDependency.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Types", "Types", "{39CAB1F5-6989-466D-A57B-9EF3C4E332ED}"
+	ProjectSection(SolutionItems) = preProject
+		DnnPackageDependencyType.md = DnnPackageDependencyType.md
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{C3C3820C-935D-4AA8-8C45-1EC2B7CC7AF9} = {DFA5D377-32A4-450E-92D7-3F4910ACA9EA}
+		{39CAB1F5-6989-466D-A57B-9EF3C4E332ED} = {DFA5D377-32A4-450E-92D7-3F4910ACA9EA}
 	EndGlobalSection
 EndGlobal

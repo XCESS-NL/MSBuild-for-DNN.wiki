@@ -1,5 +1,7 @@
 ## DnnPackageDependency
 
+Specifies a dependency on installed version or extension
+
 ### Usage
     DnnPackageDependency(DnnPackageDependencyType, Identification)
 
@@ -7,6 +9,6 @@
 
 ### See Also
 
-DnnPackageDependencyType
+[DnnPackageDependencyType](DnnPackageDependencyType)
  
 ### Samples
