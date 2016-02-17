@@ -1,1 +1,1 @@
-Specifies ### Usage### References### TypesSpecifies the  types available ### Samples
+Specifies name of the package### Usage    DnnBusinessController### References### TypesNone ### Samples

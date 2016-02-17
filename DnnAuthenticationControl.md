@@ -1,1 +1,1 @@
-Specifies ### Usage### References### TypesSpecifies the  types available ### Samples
+Specifies ### Usage	DnnAuthenticationControl(DnnAuthenticationControlType controlType)### References### TypesSpecifies the  types available     public enum DnnAuthenticationControlType    {		Login,        Logoff,        Settings    }### Samples

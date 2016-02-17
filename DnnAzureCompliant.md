@@ -1,1 +1,1 @@
-Specifies ### Usage### References### TypesSpecifies the  types available ### Samples
+Specifies Azure (cloud) compliance### Usage    DnnAzureCompliantAttribute(bool isCompliant)### References### ArgumentsBoolean **isCompliant** True/False. Defaults to False ### Samples

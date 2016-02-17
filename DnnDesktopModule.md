@@ -1,1 +1,1 @@
-Specifies ### Usage### References### TypesSpecifies the  types available ### Samples
+Specifies the name and attributes of the DesktopModule### Usage    DnnDesktopModuleAttribute(string moduleName)### References### ArgumentsmoduleName: name of the module### Attributesstring Foldernamebool IsAdminbool IsPremiumstring ModuleName ### Samples
