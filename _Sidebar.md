@@ -1,3 +1,5 @@
 Introduction
-Attributes
-Types
+
+[Attributes](Attributes-and-types)
+
+[Types]
