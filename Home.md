@@ -7,4 +7,5 @@ Welcome to the MSBuild-for-DNN wiki!
 * What can we handle
 
 ## Overview of arguments
-* [Overview attributes and types](attributes and types)
+* [Overview attributes](Attributes)
+* [Types](Types)
