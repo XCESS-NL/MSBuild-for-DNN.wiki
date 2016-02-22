@@ -1,1 +1,1 @@
-Specifies ### Usage### References### TypesSpecifies the  types available ### Samples
+Specifies a module control for an MVC based extension### Usage    [DnnMvcModuleControl]### References### TypesSpecifies the  types available ### Example

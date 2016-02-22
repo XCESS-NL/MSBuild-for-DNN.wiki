@@ -1,1 +1,1 @@
-Specifies Azure (cloud) compliance### Usage    DnnAzureCompliantAttribute(bool isCompliant)### References### ArgumentsBoolean **isCompliant** True/False. Defaults to False ### Samples
+Specifies Azure (cloud) compliance### Usage    [DnnAzureCompliantAttribute(bool isCompliant)]### References### ArgumentsBoolean **isCompliant** True/False. Defaults to False ### Example
