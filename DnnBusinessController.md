@@ -1,40 +1,34 @@
-The businesscontroller contains information about the implemented interfaces. This will also generate the \<Supported Features\>
-    tag. When the module implements the IUpgradeable interface it will also need an \<eventmessage\>
-        tag in the manifest file.
+The businesscontroller contains information about the implemented interfaces. This will also generate the \<Supported Features\> tag. When the module implements the IUpgradeable interface it will also need an \<eventmessage\> tag in the manifest file.
 
-        Specifies name of the package
+### Usage
 
-        ### Usage
+DnnBusinessController
 
-        DnnBusinessController
+### Types
 
-        ### Types
+None
 
-        None
+### Example
+	[DnnBusinessController]
+	public class FeatureController : ISearchable, IUpgradeable
+	{
+	#region Implementation of ISearchable
 
-        ### Example
+	public SearchItemInfoCollection GetSearchItems(ModuleInfo ModInfo)
+	{
+	...
+	}
 
+	#endregion
 
-        [DnnBusinessController]
-        public class FeatureController : ISearchable, IUpgradeable
-        {
-        #region Implementation of ISearchable
+	#region Implementation of IUpgradeable
 
-        public SearchItemInfoCollection GetSearchItems(ModuleInfo ModInfo)
-        {
-        ...
-        }
+	public string UpgradeModule(string Version)
+	{
+	...
+	}
 
-        #endregion
-
-        #region Implementation of IUpgradeable
-
-        public string UpgradeModule(string Version)
-        {
-        ...
-        }
-
-        #endregion
-        }
+	#endregion
+	}
 
 ### References
