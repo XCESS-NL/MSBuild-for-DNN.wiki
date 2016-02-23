@@ -3,17 +3,20 @@ Each control that must be included in the manifest file, must have its propertie
 ### Usage
     [DnnModuleControl(controlKey, name, controlType)]
 
-### References
+### Arguments
+|	Attribute	|	Type	|	Description	||:--- |:--- |:--- || controlKey | DnnModuleControlKeys | Function of control |
+| name | string | User friendly name of the control |
+| controlType | DnnControlType | Type of the control |
 
 ### Types and properties
 
-controlKey: 
+DnnModulecontrolKey: 
 
     DnnModuleControlKeys.Edit
     DnnModuleControlKeys.Settings
     DnnModuleControlKeys.View
 
-controlType: Specifies the  control types available
+DnnControlType: Specifies the  control types available
 
     public enum DnnControlType
     {
@@ -31,3 +34,5 @@ controlType: Specifies the  control types available
     public partial class View : UserControl
         { ...
         }
+
+### References

@@ -4,8 +4,8 @@ This MSBuild extension will generate a consistent Installation Package for a DNN
 
 ## Objectives
 
-* Complete generation of DNN extention manifest
-* COmplete optimal packaging of install pack
+* Complete generation of DNN extension manifest
+* Complete packaging of install pack for the best install possible
 * Everything controlled by attributes in the source & MSBuild
 
 ## Overview of elements

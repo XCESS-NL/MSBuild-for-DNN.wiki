@@ -1,4 +1,15 @@
-Specifies ### Usage    [DnnPackage(string name, DnnPackageType)]### References### Types    public enum DnnPackageType
+Specifies the package and type
+
+### Usage
+
+    DnnPackage(name, packageType)
+
+|	Arguments	|	Type	|	Description	||:--- |:--- |:--- || name | string | name of the install packages. Defauilts to the assembly name |
+| packageType | DnnPackageType | Type of extension |
+
+### Types
+
+    public enum DnnPackageType
     {
         Auth_System,
         Container,
@@ -10,4 +21,8 @@ Specifies ### Usage    [DnnPackage(string name, DnnPackageType)]### Refere
         Skin,
         SkinObject
     }
- ### Example
+ 
+### Example
+
+### References
+
